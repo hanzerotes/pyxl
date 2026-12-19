@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Pyxl" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/black</item>
+        <item name="android:statusBarColor">@color/black</item>
+        <item name="android:navigationBarColor">@color/black</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Theme.Pyxl.Trans" parent="@android:style/Theme.Translucent.NoTitleBar" />
+</resources>
